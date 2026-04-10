@@ -1,0 +1,12 @@
+.env
+config/.env
+*.pyc
+__pycache__/
+*.db
+storage/
+logs/
+node_modules/
+.next/
+dist/
+.venv/
+.git/

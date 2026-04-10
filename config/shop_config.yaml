@@ -1,0 +1,37 @@
+# 뷰티샵 기본 설정
+shop:
+  name: ""
+  address: ""
+  phone: ""
+  description: ""
+  services: []
+  #  - name: "커트"
+  #    price: 20000
+  #    description: "여성 커트"
+  #    duration_min: 30
+
+# 톤앤매너 설정
+tone:
+  brand_voice: "친근하고 전문적인"
+  formality: "존댓말"
+  emoji_usage: "적절히 사용"
+  target_audience: "20~40대 여성"
+  forbidden_words: ["최저가", "무조건", "100%"]
+
+# 스케줄 설정
+schedule:
+  naver_blog:
+    frequency: "3/week"
+    days: ["mon", "wed", "fri"]
+    time: "10:00"
+    content_types: ["시술후기", "뷰티팁", "이벤트공지"]
+  instagram:
+    frequency: "5/week"
+    days: ["mon", "tue", "wed", "thu", "fri"]
+    time: "12:00"
+    content_types: ["비포애프터", "릴스", "카드뉴스"]
+  youtube:
+    frequency: "2/week"
+    days: ["tue", "thu"]
+    time: "14:00"
+    content_types: ["시술영상", "숏츠", "뷰티팁영상"]
